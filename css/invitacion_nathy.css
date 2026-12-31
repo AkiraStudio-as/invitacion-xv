@@ -21,7 +21,7 @@ body {
 ===================================== */ 
  
 #background_big { 
-	background-color: #D5BBF6; 
+	background-image: url("../IMGS/background_big.jpeg");
 	overflow-x: hidden; 
 	width: 100%; 
 	min-height: 100vh; 
@@ -656,7 +656,12 @@ body {
 ===================================== */ 
  
 @media (max-width: 600px) { 
- 
+ 	#background_big {
+    background-image: url("../IMGS/background_media.jpeg");
+    background-size: 100% auto;
+    background-position: center top;
+    background-repeat: repeat-y;
+	}
 	.portada { 
 		width: 100%; 
 	} 
